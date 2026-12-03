@@ -1,5 +1,11 @@
 # Home Lab Disaster Recovery Automation
 
+
+**Live interview demo:** [Open the visual walkthrough](https://rybnd.github.io/home-lab-disaster-recovery/)
+
+> The page shows labeled sample scenario values. It does not connect to live infrastructure or claim measured production results.
+
+
 Automate backup, restore, and failover simulation for a simple home lab (web, DB, file server) using Ansible and Bash.
 
 ## Features
