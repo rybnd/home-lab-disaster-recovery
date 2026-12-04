@@ -30,3 +30,8 @@ The page is **illustrative only**: it does not connect to servers or execute Ans
 - Ansible
 - Bash
 - VMs (VirtualBox/VMware) or physical servers with SSH access
+
+
+## Hosted recovery scenario
+
+Use **Simulate outage** to mark the database offline, then **Simulate restore** to return it to healthy status. The displayed 11-minute snapshot age and 2-minute-40-second recovery target are scenario inputs, not measured recovery results. No server or VM is changed by the browser demo.
